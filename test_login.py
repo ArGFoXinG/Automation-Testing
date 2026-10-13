@@ -31,7 +31,7 @@ def test_login_exitoso():
     # es otra forma de localizar el elemento 
     # titulo = driver.find_element(By.CSS_SELECTOR, ") 
     # VALIDAR LA URL DESPUÉS DEL LOGIN
-    #assert driver.current_url == "https://www.saucedemo.com/inventory.html"
+    assert driver.current_url == "https://www.saucedemo.com/inventory.html"
     assert titulo.text == "Swag Labs"
     
     #input("Presiona ENTER para cerrar")
