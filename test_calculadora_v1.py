@@ -6,7 +6,7 @@ from calculadora import suma,resta,multiplicacion,division
 def test_suma():
     resultado = suma(8,3)
 
-    assert resultado == 8
+    assert resultado == 11
 
 @pytest.mark.operador
 def test_resta():
@@ -22,7 +22,7 @@ def test_multiplicacion():
 
 @pytest.mark.operador
 def test_division():
-    resultado = division("10",2)
+    resultado = division(10,2)
 
     assert resultado == 5
 
